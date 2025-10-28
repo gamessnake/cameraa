@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>کنترل از راه دور دوربین</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>کنترل از راه دور دوربین (WebRTC)</h1>
+
+  <div class="section">
+    <button id="startCamera">شروع دوربین</button>
+    <button id="createOffer">ساخت لینک اتصال</button>
+    <textarea id="offer" placeholder="Offer"></textarea>
+    <textarea id="answer" placeholder="Answer"></textarea>
+    <button id="applyAnswer">اعمال Answer</button>
+  </div>
+
+  <video id="localVideo" autoplay playsinline muted></video>
+  <video id="remoteVideo" autoplay playsinline></video>
+
+  <div class="section">
+    <button id="takePhoto">📸 عکس بگیر</button>
+    <button id="startRecord">🎥 شروع ضبط</button>
+    <button id="stopRecord">⏹ توقف ضبط</button>
+  </div>
+
+  <canvas id="canvas" style="display:none;"></canvas>
+  <a id="downloadLink" download="photo.png" style="display:none;">دانلود عکس</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
